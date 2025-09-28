@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Website</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f34e21; /* Overall background color */
+        }
+
+        /* Header Styles */
+        header {
+            background-image: url("/images/news-update-8499266_960_720.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: rgb(235, 173, 49);
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 4em;
+            text-shadow: 4px 4px 6px #c62727;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #14175d;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            cursor: pointer; /* Make the links look clickable */
+        }
+
+        /* Main Content Styles */
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .main-content {
+            flex: 70%;
+            padding-right: 20px;
+        }
+
+        .news-item {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: white;
+        }
+
+        .news-item h2 {
+            color: #333;
+        }
+
+        .news-item p {
+            color: #666;
+        }
+
+        .news-item img {
+            width: 3in;  /* 3 inch width */
+            height: 3in; /* 3 inch height */
+            margin-bottom: 10px;
+        }
+
+        /* Ads Styles */
+        .ads {
+            flex: 30%;
+            background-color: #eee;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .ads img {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        #countdown {
+            font-size: 1.2em;
+            color: #007bff;
+            margin-top: 10px;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-family: "Times New Roman", Times, serif;
+            font-size: small;
+        }
+
+        /* News Today Styles */
+        .news-today-container {
+            text-align: center; /* Center the image and description */
+        }
+
+        .news-today-image {
+            width: 100%;  /* Full screen width */
+            max-height: 3in; /* set maximum height for the image */
+            object-fit: contain; /* Maintain aspect ratio and fit within the area */
+            margin-bottom: 10px;
+        }
+
+        /* Hidden Section Styles */
+        .hidden-section {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Current Events</h1>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a onclick="showSection('home')">Home</a> |
+        <a onclick="showSection('details')">Details</a> |
+        <a onclick="showSection('news_today')">News Today</a>
+    </nav>
+
+    <!-- Home Section -->
+    <div id="home" class="section">
+        <!-- Main Content Section -->
+        <div class="container">
+            <section class="main-content">
+                <div class="news-item">
+                    <h2>Breaking News: Flood Control DPWH Project</h2>
+                    <img src="/images/AA1LG8wX.jfif" alt="Breaking News Image">
+                    <p>In July 2025, President Marcos told the fourth State of the Nation Address his government had achieved over 5,500 flood control projects and was beginning at least ten large government projects worth over ₱500 billion (US$10.15 billion) in the next 13 years. These projects were necessary to assist in flooding, particularly in Metro Manila and Central Luzon, but also, the Department of Public Works and Highways cited poor waste management as the reason behind increased floods.Many towns of the Philippines had flood control projects, and some large cities got many.In 2021, Marcos vetoed 16.7 billion (339.09 million US dollars) of flood control projects in the 2025 national budget, claiming that some were not needed and were not in the right locations.</p>
+                </div>
+                <div class="news-item">
+                    <h2>Marcoleta present "Surprise Witness"</h2>
+                    <img src="/images/Screenshot 2025-09-28 223510.png" alt="Another News Image">
+                    <p>Senate President Pro Tempore Panfilo-Ping Lacson petitioned that the veracity of Orly Regala Guteza, the purported security consultant of Ako Bicol party-list congresswoman Zaldy Co, has to be placed under closer scrutiny. This involves checking of his background and past records.Lacson said this one day after Senator Rodante Marcoleta brought to the Senate Blue Ribbon Committee which he heads Guteza.The witness appeared unannounced and even the chair of the committee was caught off guard, as he wrote in a social media post on Friday.Due to the gravity of the testimony given by Guteza yesterday, a full background check and a review of the records of the Orly Regala Guteza is required, said Lacson.</p>
+            </div>
+        </section>
+
+        <!-- Ads Section -->
+        <aside class="ads">
+            <img src="/images/coming soon.png" alt="Shopping Website Ad">
+            <div id="countdown">
+                Sale starts in: <span id="timer"></span>
+            </div>
+        </aside>
+    </div>
+
+        </div>
+
+    <!-- Details Section -->
+    <div id="details" class="section hidden-section">
+        <h1>Details</h1>
+        <p><b>Disclaimer:</b> This website is made for school purposes only.</p>
+        <p><b>Authorized Personnel/Author/Owner</b></p>
+        <p>BUGA-AY, SHIENA MAE P.</p>
+        <p>DELOS SANTOS, MIKAELLA KATE L.</p>
+    </div>
+
+    <!-- News Today Section -->
+    <div id="news_today" class="section hidden-section">
+        <h1>News Today</h1>
+        <div class="news-today-container">
+            <img src="/images/news_today_image.jpg" alt="News Today Image" class="news-today-image">
+            <p>Details about the news today go here. Replace this text with your news details!</p>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        Contact: 09923479121 | Facebook page name: current events
+    </footer>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            var sections = document.querySelectorAll('.section');
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].classList.add('hidden-section');
+            }
+
+            // Show the selected section
+            document.getElementById(sectionId).classList.remove('hidden-section');
+        }
+
+        // Initially show the home section
+        showSection('home');
+
+        // Set the date we're counting down to
+        var countDownDate = new Date("Oct 10, 2025 00:00:00").getTime();
+
+        // Update the countdown every 1 second
+        var x = setInterval(function() {
+            // Get today's date and time
+            var now = new Date().getTime();
+
+            // Find the distance between now and the count down date
+            var distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result in the element with id="timer"
+            document.getElementById("timer").innerHTML = days + "d " + hours + "h "
+                + minutes + "m " + seconds + "s ";
+
+            // If the count down is finished, write some text
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("timer").innerHTML = "Sale has started!";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
